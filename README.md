@@ -5,8 +5,8 @@ Overview:-
 This is a professional, stateless RESTful API built with Java and Spring Boot. It implements industry-standard security protocols to handle user registration, login, and secure data access.
 
 Tech Stack:-
-Language: Java 17+
-Framework: Spring Boot 3.x
+Language: Java 17
+Framework: Spring Boot
 Security: Spring Security and JWT (JSON Web Tokens)
 Data Persistence: Spring Data JPA (MySQL)
 Build Tool: Maven
